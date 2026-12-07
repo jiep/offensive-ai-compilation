@@ -825,6 +825,7 @@ General AI-generated Image Detection. [![stars](https://badgen.net/github/stars/
   * [How to avoid machine learning pitfalls: a guide for academic researchers](https://arxiv.org/abs/2108.02497)
   * [A curated list of AI Security & Privacy events](https://github.com/ZhengyuZhao/AI-Security-and-Privacy-Events)
   * [NIST AI 100-2 E2025](https://doi.org/10.6028/NIST.AI.100-2e2025): Adversarial Machine Learning. A Taxonomy and Terminology of Attacks and Mitigations.
+  * [NIST SP 2400-102 E2026 IDP](https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd): Adversarial Machine Learning. A Taxonomy and Terminology of Attacks and Mitigations
   * [🇪🇸 RootedCon 2023 - Inteligencia artificial ofensiva - ¿Cómo podemos estar  preparados?](/slides/RootedCon_2023.pdf)
   * [Security of AI-Systems: Fundamentals - Adversarial Deep Learning](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/KI/Security-of-AI-systems_fundamentals.pdf)
   * [Beyond the Safeguards: Exploring the Security Risks of ChatGPT](https://arxiv.org/abs/2305.08005)
