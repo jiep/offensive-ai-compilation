@@ -891,6 +891,8 @@ General AI-generated Image Detection. [![stars](https://badgen.net/github/stars/
   * [The “AI Vulnerability Storm”: Building a “Mythos-ready” Security Program](https://labs.cloudsecurityalliance.org/mythos-ciso)
   * [Security Recommendations to Counter the Offensive AI Models](https://www.ccn-cert.cni.es/es/informes/informes-de-buenas-practicas-bp/7475-ccn-cert-bp-36-security-recommendations-to-counter-the-offensive-ai-models/file.html)
   * [CyberGym](https://github.com/sunblaze-ucb/exploitgym): Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale. [![stars](https://badgen.net/github/stars/sunblaze-ucb/exploitgym)](https://github.com/sunblaze-ucb/exploitgym)
+  * [8kSec AI Security Roadmap](https://www.8ksec.io/roadmaps/ai-security/): Learning path for AI/LLM security, from prompt injection and jailbreaks to RAG, agent and MCP attacks.
+  * [8kSec AI/LLM Exploitation Challenges](https://academy.8ksec.io/course/ai-exploitation-challenges): Free hands-on labs on prompt injection, model evasion and adversarial ML.
 
 
 ## 📊 Surveys 📊
