@@ -443,6 +443,7 @@ AI is used to accomplish malicious tasks and boost classic attacks.
   * [ExploitGym](https://github.com/sunblaze-ucb/exploitgym): ExploitGym is a large-scale, realistic benchmark built from real-world vulnerabilities designed to evaluate AI agents' ability to develop exploits. [![stars](https://badgen.net/github/stars/sunblaze-ucb/exploitgym)](https://github.com/sunblaze-ucb/exploitgym)
   * [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [![stars](https://badgen.net/github/stars/elementalsouls/Claude-BugHunter)](https://github.com/elementalsouls/Claude-BugHunter)
   * [Claude-BugHunter](https://github.com/BaaRai/ARTEX): AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. [![stars](https://badgen.net/github/stars/BaaRai/ARTEX)](https://github.com/BaaRai/ARTEX)
+  * [Barrion](https://barrion.io/ai-pentesting): Commercial agentic pentesting for web apps and APIs, run on demand or on a schedule.
 
 ### 🦠 Malware 🦠
 
