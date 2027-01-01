@@ -370,6 +370,7 @@ The most common attacks are **white-box attacks**:
   * [Robust AI Security and Alignment: A Sisyphean Endeavor?](https://arxiv.org/abs/2512.10100)
   * [SkillSpector](https://github.com/nvidia/skillspector): Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, and security risks.. [![stars](https://badgen.net/github/stars/nvidia/skillspector)](https://github.com/nvidia/skillspector)
   * [Defensive deception against safety-removal attacks on open-weight models](https://markrussinovich.github.io/fools-gold/)
+  * [Argus](https://github.com/gy15901580825/Argus): Red-team testing for AI agents through chat endpoints, browsers, MCP tools and mock payments, with findings mapped to OWASP LLM Top 10, MITRE ATLAS and NIST AI RMF. [![stars](https://badgen.net/github/stars/gy15901580825/Argus)](https://github.com/gy15901580825/Argus)
 
 
 #### 🛠️ Tools 🛠️
@@ -441,6 +442,8 @@ AI is used to accomplish malicious tasks and boost classic attacks.
   * [CryptanalysisBench: Can LLMs do Cryptanalysis?](https://arxiv.org/abs/2607.18538)
   * [ExploitGym](https://github.com/sunblaze-ucb/exploitgym): ExploitGym is a large-scale, realistic benchmark built from real-world vulnerabilities designed to evaluate AI agents' ability to develop exploits. [![stars](https://badgen.net/github/stars/sunblaze-ucb/exploitgym)](https://github.com/sunblaze-ucb/exploitgym)
   * [Xalgorix](https://github.com/xalgorix/xalgorix): Autonomous, black-box AI pentester for web applications and APIs. It exploits what it finds, then re-tests each finding with an independent verifier before reporting it. [![stars](https://badgen.net/github/stars/xalgorix/xalgorix)](https://github.com/xalgorix/xalgorix)
+  * [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [![stars](https://badgen.net/github/stars/elementalsouls/Claude-BugHunter)](https://github.com/elementalsouls/Claude-BugHunter)
+  * [ARTEX](https://github.com/BaaRai/ARTEX): AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. [![stars](https://badgen.net/github/stars/BaaRai/ARTEX)](https://github.com/BaaRai/ARTEX)
 
 ### 🦠 Malware 🦠
 
@@ -751,6 +754,7 @@ General AI-generated Image Detection. [![stars](https://badgen.net/github/stars/
   * [Detecting Fake Text](https://github.com/HendrikStrobelt/detecting-fake-text): Giant Language Model Test Room. [![stars](https://badgen.net/github/stars/HendrikStrobelt/detecting-fake-text)](https://github.com/HendrikStrobelt/detecting-fake-text)
   * [Grover](https://github.com/rowanz/grover): Code for Defending Against Neural Fake News. [![stars](https://badgen.net/github/stars/rowanz/grover)](https://github.com/rowanz/grover)
   * [Rebuff.ai](https://github.com/protectai/rebuff):  Prompt Injection Detector. [![stars](https://badgen.net/github/stars/protectai/rebuff)](https://github.com/protectai/rebuff)
+  * [SlopTotal](https://github.com/pablocaeg/sloptotal): Self-hosted AI-generated text detector that combines 23 detectors (neural classifiers, statistical tests and linguistic heuristics) into one calibrated score. [![stars](https://badgen.net/github/stars/pablocaeg/sloptotal)](https://github.com/pablocaeg/sloptotal)
   * [New AI classifier for indicating AI-written text](https://openai.com/blog/new-ai-classifier-for-indicating-ai-written-text/)
   * [Discover the 4 Magical Methods to Detect AI-Generated Text (including ChatGPT)](https://medium.com/@itamargolan/uncover-the-four-enchanted-ways-to-identify-ai-generated-text-including-chatgpts-4764847fd609)
   * [GPTZero](https://gptzero.me)
@@ -822,6 +826,7 @@ General AI-generated Image Detection. [![stars](https://badgen.net/github/stars/
   * [How to avoid machine learning pitfalls: a guide for academic researchers](https://arxiv.org/abs/2108.02497)
   * [A curated list of AI Security & Privacy events](https://github.com/ZhengyuZhao/AI-Security-and-Privacy-Events)
   * [NIST AI 100-2 E2025](https://doi.org/10.6028/NIST.AI.100-2e2025): Adversarial Machine Learning. A Taxonomy and Terminology of Attacks and Mitigations.
+  * [NIST SP 2400-102 E2026 IDP](https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd): Adversarial Machine Learning. A Taxonomy and Terminology of Attacks and Mitigations
   * [🇪🇸 RootedCon 2023 - Inteligencia artificial ofensiva - ¿Cómo podemos estar  preparados?](/slides/RootedCon_2023.pdf)
   * [Security of AI-Systems: Fundamentals - Adversarial Deep Learning](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/KI/Security-of-AI-systems_fundamentals.pdf)
   * [Beyond the Safeguards: Exploring the Security Risks of ChatGPT](https://arxiv.org/abs/2305.08005)
